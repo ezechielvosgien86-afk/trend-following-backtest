@@ -1,0 +1,12 @@
+# Données téléchargées : elles ne doivent pas être publiées, chacun les télécharge chez soi
+data/
+*.csv
+
+# Fichiers créés par Python
+.venv
+.venv.nosync/
+__pycache__/
+.pytest_cache/
+
+# macOS
+.DS_Store

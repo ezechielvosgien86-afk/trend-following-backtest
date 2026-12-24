@@ -1,0 +1,16 @@
+[project]
+name = "trend-following-backtest"
+version = "0.1.0"
+description = "Une règle de tendance toute simple rapporte-t-elle plus que d'acheter et garder le marché américain, frais compris ?"
+requires-python = "==3.13.*"  # la seule version essayée
+dependencies = [
+    "matplotlib>=3.10",
+    "pandas>=3.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
