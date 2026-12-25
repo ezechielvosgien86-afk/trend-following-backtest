@@ -67,7 +67,7 @@ Chaque ligne horizontale vaut dix fois la précédente. La règle prend son avan
 4. **L'argent de côté.** Il rapporte le taux des bons du Trésor à un mois : des prêts d'un mois à l'État américain. Sur le siècle, cela fait environ 3,2 % par an.
 5. **Les frais.** Chaque achat ou vente coûte 0,10 % du portefeuille, premier achat compris. La règle en fait 561 en un siècle, près de 6 par an.
 6. **La comparaison.** Tous les placements partent le même jour, le 4 mars 1927, dès que la première moyenne de 200 jours est connue.
-7. **Les contrôles.** Des tests vérifient les calculs sur de petits exemples. Les résultats ont aussi été refaits à part, sans ce code (voir « L'aide d'une IA »).
+7. **Les contrôles.** Des tests vérifient les calculs sur de petits exemples. Les résultats ont aussi été refaits à part, sans ce code.
 
 Un exemple sur quatre jours, qui sert aussi de test :
 
