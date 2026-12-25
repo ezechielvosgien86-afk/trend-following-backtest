@@ -222,9 +222,6 @@ uv run pytest
 | `main.py` | Lance tout |
 | `tests/` | De petits exemples, vérifiables à la main, et le programme entier sur un marché inventé |
 
-## L'aide d'une IA
-
-J'ai fait ce projet pour apprendre les bases du métier, étape par étape, avec Claude, une IA d'Anthropic. Elle a écrit le code, les tests et cette page. Elle a aussi recalculé les résultats à part, sans le code du projet. De mon côté, j'ai lancé trois des programmes sur mon ordinateur. J'ai aussi calculé un petit exemple : 100 $ qui gagnent 10 %, puis perdent 10 %, deviennent 99 <span>$</span>, car les -10 % s'appliquent sur 110 $.
 
 ## Licence
 
