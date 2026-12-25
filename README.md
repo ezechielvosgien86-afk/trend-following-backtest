@@ -1,6 +1,6 @@
 # Suivre la tendance rapporte-t-il plus qu'acheter et garder ?
 
-Un petit projet de finance quantitative (la finance par le calcul), en Python : une règle de tendance, testée sur un siècle de bourse américaine. Les données viennent de la bibliothèque de Kenneth R. French (université Dartmouth), très utilisée par les chercheurs.
+Un petit projet de finance quantitative (la finance par le calcul), en Python : une règle de tendance, testée sur un siècle de bourse américaine. Les données viennent de la bibliothèque de Kenneth R. French (université Dartmouth), très utilisée par les chercheurs. Je l'ai fait pour apprendre, avec une IA qui a écrit le code.
 
 ## La question
 
